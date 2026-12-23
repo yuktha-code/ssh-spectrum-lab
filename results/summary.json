@@ -1,0 +1,16 @@
+{
+  "method": "classical dense exact diagonalization; no VQE or quantum hardware",
+  "cells": 16,
+  "topological_v_over_w_0_6": {
+    "winding": 1,
+    "near_zero_abs_energy": 0.0001805511760475826,
+    "boundary_weight": 0.8704015885908843
+  },
+  "trivial_v_over_w_1_4": {
+    "winding": 0,
+    "near_zero_abs_energy": 0.4438785558343824,
+    "boundary_weight": 0.08496293714509162
+  },
+  "maximum_chiral_residual": 0.0,
+  "maximum_spectral_symmetry_residual": 2.220446049250313e-15
+}
